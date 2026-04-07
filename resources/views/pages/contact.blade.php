@@ -1,131 +1,91 @@
 @extends('layouts.app')
 
-@section('title', 'Contact')
+@section('title', 'Contact - Tredla Foods Co.')
 
 @section('content')
-    <section class="hero" style="padding-bottom: 42px;">
-        <div class="container" style="max-width: 900px;">
-            <span class="section-eyebrow">Contact</span>
-            <h1>Let’s discuss your sourcing requirements.</h1>
-            <p class="section-text" style="margin-top: 18px;">
-                Get in touch with Tredla Foods Co. to learn more about our product range,
-                market coverage, and how we can support your business with processed fruit products.
-            </p>
-        </div>
-    </section>
 
-    <section>
-        <div class="container split-section" style="align-items: start;">
-            <div>
-                <span class="section-eyebrow">Get in touch</span>
-                <h2 class="section-title">We’re here to support your business inquiries.</h2>
-                <p class="section-text">
-                    Whether you are looking for product information, sourcing options,
-                    or a reliable supply partner, our team is ready to help.
-                </p>
-
-                <div class="feature-list" style="margin-top: 32px;">
-                    <div class="feature-item">
-                        <h3>Email</h3>
-                        <p>info@tredlafoods.com</p>
-                    </div>
-
-                    <div class="feature-item">
-                        <h3>Phone</h3>
-                        <p>+00 123 456 789</p>
-                    </div>
-
-                    <div class="feature-item">
-                        <h3>Markets</h3>
-                        <p>Serving international buyers with a strong focus on Europe.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card" style="padding: 0; overflow: hidden;">
-                <div class="card-body" style="padding: 32px;">
-                    <span class="section-eyebrow">Inquiry form</span>
-                    <h2 style="font-size: 2rem; color: var(--forest-dark); margin-bottom: 14px;">
-                        Send us a message
-                    </h2>
-                    <p class="section-text" style="margin-bottom: 28px;">
-                        Tell us a bit about your inquiry and we’ll get back to you as soon as possible.
-                    </p>
-
-                    <form>
-                        <div style="display: grid; gap: 18px;">
-                            <div>
-                                <label for="name" style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--forest-dark);">
-                                    Full Name
-                                </label>
-                                <input
-                                    type="text"
-                                    id="name"
-                                    name="name"
-                                    placeholder="Your name"
-                                    style="width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; font-size: 1rem; background: #fff;"
-                                >
-                            </div>
-
-                            <div>
-                                <label for="email" style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--forest-dark);">
-                                    Email Address
-                                </label>
-                                <input
-                                    type="email"
-                                    id="email"
-                                    name="email"
-                                    placeholder="your@email.com"
-                                    style="width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; font-size: 1rem; background: #fff;"
-                                >
-                            </div>
-
-                            <div>
-                                <label for="company" style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--forest-dark);">
-                                    Company
-                                </label>
-                                <input
-                                    type="text"
-                                    id="company"
-                                    name="company"
-                                    placeholder="Company name"
-                                    style="width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; font-size: 1rem; background: #fff;"
-                                >
-                            </div>
-
-                            <div>
-                                <label for="message" style="display: block; margin-bottom: 8px; font-weight: 600; color: var(--forest-dark);">
-                                    Message
-                                </label>
-                                <textarea
-                                    id="message"
-                                    name="message"
-                                    rows="6"
-                                    placeholder="Tell us about your inquiry"
-                                    style="width: 100%; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; font-size: 1rem; background: #fff; resize: vertical;"
-                                ></textarea>
-                            </div>
-
-                            <div>
-                                <button type="submit" class="btn btn-primary" style="border: none; cursor: pointer;">
-                                    Send Inquiry
-                                </button>
-                            </div>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="soft-section section-glow">
+    <section class="soft-section">
         <div class="container">
-            <span class="section-eyebrow">Business inquiries</span>
-            <h2 class="section-title">A reliable point of contact for international trade.</h2>
+            <span class="section-eyebrow">Contact</span>
+            <h1 class="section-title">Get in touch</h1>
             <p class="section-text">
-                We welcome inquiries from importers, distributors, and industrial buyers seeking
-                processed fruit products and dependable sourcing solutions.
+                Reach out to discuss supply opportunities, partnerships, or product availability.
             </p>
+
+            <div style="margin-top: 40px; max-width: 700px;">
+
+                @if(session('success'))
+                    <div style="margin-bottom: 20px; padding: 14px 16px; border-radius: 14px; background: #eef6ef; color: var(--forest-dark); border: 1px solid #cfe3d2;">
+                        {{ session('success') }}
+                    </div>
+                @endif
+
+                @if ($errors->any())
+                    <div style="margin-bottom: 20px; padding: 14px 16px; border-radius: 14px; background: #fff4f4; color: #8a1f1f; border: 1px solid #efcaca;">
+                        Please correct the highlighted fields below.
+                    </div>
+                @endif
+
+                <form action="{{ route('contact.store') }}" method="POST" style="display: grid; gap: 16px;">
+                    @csrf
+
+                    <div>
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Your name"
+                            value="{{ old('name') }}"
+                            style="width: 100%; padding: 14px 16px; border: 1px solid {{ $errors->has('name') ? '#d9534f' : 'var(--line)' }}; border-radius: 14px; font-size: 1rem; background: #fff;"
+                        >
+                        @error('name')
+                        <p style="margin-top: 8px; font-size: 0.92rem; color: #b42318;">{{ $message }}</p>
+                        @enderror
+                    </div>
+
+                    <div>
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Your email"
+                            value="{{ old('email') }}"
+                            style="width: 100%; padding: 14px 16px; border: 1px solid {{ $errors->has('email') ? '#d9534f' : 'var(--line)' }}; border-radius: 14px; font-size: 1rem; background: #fff;"
+                        >
+                        @error('email')
+                        <p style="margin-top: 8px; font-size: 0.92rem; color: #b42318;">{{ $message }}</p>
+                        @enderror
+                    </div>
+
+                    <div>
+                        <input
+                            type="text"
+                            name="company"
+                            placeholder="Company (optional)"
+                            value="{{ old('company') }}"
+                            style="width: 100%; padding: 14px 16px; border: 1px solid {{ $errors->has('company') ? '#d9534f' : 'var(--line)' }}; border-radius: 14px; font-size: 1rem; background: #fff;"
+                        >
+                        @error('company')
+                        <p style="margin-top: 8px; font-size: 0.92rem; color: #b42318;">{{ $message }}</p>
+                        @enderror
+                    </div>
+
+                    <div>
+                    <textarea
+                        name="message"
+                        rows="6"
+                        placeholder="Tell us about your inquiry"
+                        style="width: 100%; padding: 14px 16px; border: 1px solid {{ $errors->has('message') ? '#d9534f' : 'var(--line)' }}; border-radius: 14px; font-size: 1rem; background: #fff; resize: vertical;"
+                    >{{ old('message') }}</textarea>
+                        @error('message')
+                        <p style="margin-top: 8px; font-size: 0.92rem; color: #b42318;">{{ $message }}</p>
+                        @enderror
+                    </div>
+
+                    <button class="btn btn-primary" type="submit">
+                        Send Inquiry
+                    </button>
+                </form>
+            </div>
         </div>
     </section>
+
 @endsection

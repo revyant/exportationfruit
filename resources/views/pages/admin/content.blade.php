@@ -12,13 +12,18 @@
             @csrf
 
             <div style="margin-bottom: 20px;">
-                <label>Homepage Hero Tittle</label>
+                <label>Homepage Hero Title</label>
                 <input type="text" name="home_hero_title" value="{{ $contents['home_hero_title'] ?? '' }}" style="width: 100%; padding: 10px;">
             </div>
 
             <div style="margin-bottom: 20px;">
                 <label>Homepage Text</label>
                 <textarea name="home_hero_text" rows="4" style="width: 100%; padding: 10px;">{{ $contents['home_hero_text'] ?? '' }}</textarea>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <label>Homepage Hero Image URL</label>
+                <input type="text" name="home_hero_image" value="{{ $contents['home_hero_image'] ?? '' }}" style="width: 100%; padding: 10px;">
             </div>
 
             <div style="margin-bottom: 20px;">

@@ -44,7 +44,15 @@
                 </div>
             </div>
 
-            <div class="hero-visual">
+            <div class="hero-visual"
+                 style="
+                    background:
+                        linear-gradient(180deg, rgba(24,57,43,0.12), rgba(24,57,43,0.3)),
+                        url('{{ site_content('home_hero_image', 'https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=1200&q=80') }}');
+                    background-size: cover;
+                    background-position: center;
+                 "
+            >
                 <div class="floating-fruit fruit-one"></div>
                 <div class="floating-fruit fruit-two"></div>
                 <div class="floating-fruit fruit-three"></div>

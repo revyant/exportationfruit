@@ -16,11 +16,11 @@
         <div class="container hero-grid">
             <div class="hero-copy">
                 <span class="section-eyebrow">Processed fruit trade</span>
-                <h1>Reliable supply of processed fruit products worldwide.</h1>
+
+                <h1>{{ site_content('home_hero_title', 'Reliable supply of processed fruit products worldwide.') }}</h1>
+
                 <p>
-                    Tredla Foods Co. specializes in sourcing and distributing processed fruit products
-                    for international buyers. We work with importers, distributors, and food industry
-                    partners to deliver consistent quality and dependable supply.
+                    {{ site_content('home_hero_text', 'Tredla Foods Co. specializes in sourcing and distributing processed fruit products for international buyers.') }}
                 </p>
 
                 <div class="hero-buttons">
@@ -64,11 +64,13 @@
         <div class="container split-section">
             <div>
                 <span class="section-eyebrow">What we do</span>
-                <h2 class="section-title">Specialized in processed fruit products.</h2>
+
+                <h2 class="section-title">
+                    {{ site_content('about_title', 'Specialized in processed fruit products.') }}
+                </h2>
+
                 <p class="section-text">
-                    We focus on the sourcing and distribution of processed fruit products
-                    tailored to the needs of international buyers. Our operations are built
-                    around consistency, reliability, and professional service.
+                    {{ site_content('about_text', 'We focus on sourcing and distribution of processed fruit products.') }}
                 </p>
             </div>
 
@@ -79,10 +81,13 @@
     <section class="soft-section section-glow">
         <div class="container">
             <span class="section-eyebrow">Our products</span>
-            <h2 class="section-title">Product categories for industrial and commercial use.</h2>
+
+            <h2 class="section-title">
+                {{ site_content('products_title', 'Product categories for industrial and commercial use.') }}
+            </h2>
+
             <p class="section-text">
-                We supply a range of processed fruit products suitable for food manufacturers,
-                distributors, and beverage producers.
+                {{ site_content('products_text', 'We supply processed fruit products for manufacturers and distributors.') }}
             </p>
 
             <div class="cards">

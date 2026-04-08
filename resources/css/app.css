@@ -1,3 +1,5 @@
+@tailwind components;
+@tailwind utilities;
 * {
     box-sizing: border-box;
     margin: 0;
@@ -183,6 +185,9 @@ section {
     position: relative;
     isolation: isolate;
     padding: 76px 0 58px;
+    min-height: calc(100vh - 84px);
+    display: flex;
+    align-items: center;
     background:
         radial-gradient(circle at top left, rgba(79, 138, 88, 0.18) 0%, transparent 28%),
         radial-gradient(circle at top right, rgba(229, 138, 43, 0.15) 0%, transparent 24%),

@@ -7,13 +7,13 @@
         <div class="container split-section" style="align-items: center;">
             <div>
                 <span class="section-eyebrow">Our product range</span>
+
                 <h1 style="max-width: 760px;">
-                    Processed fruit products for industrial buyers and international trade.
+                    {{ site_content('products_title', 'Processed fruit products for industrial buyers and international trade.') }}
                 </h1>
+
                 <p class="section-text" style="margin-top: 18px; max-width: 680px;">
-                    Tredla Foods Co. supplies processed fruit products for importers, distributors,
-                    food manufacturers, and beverage companies seeking dependable sourcing and
-                    export-ready supply.
+                    {{ site_content('products_text', 'Tredla Foods Co. supplies processed fruit products for importers and manufacturers.') }}
                 </p>
 
                 <div class="hero-buttons" style="margin-top: 28px;">
@@ -36,10 +36,13 @@
     <section id="categories" class="soft-section section-glow">
         <div class="container">
             <span class="section-eyebrow">Categories</span>
-            <h2 class="section-title">Core product categories we supply.</h2>
+
+            <h2 class="section-title">
+                {{ site_content('products_title', 'Core product categories we supply.') }}
+            </h2>
+
             <p class="section-text">
-                Our portfolio is built around processed fruit products that support
-                commercial, industrial, and distribution requirements across international markets.
+                {{ site_content('products_text', 'Our portfolio supports commercial and industrial fruit supply.') }}
             </p>
         </div>
     </section>
@@ -60,8 +63,7 @@
                 <h2 class="section-title">Frozen Fruits</h2>
                 <p class="section-text">
                     We supply high-quality frozen fruit products designed for long shelf life,
-                    practical storage, and efficient distribution. Frozen fruit solutions are ideal
-                    for buyers who require dependable availability and commercial flexibility.
+                    practical storage, and efficient distribution.
                 </p>
 
                 <div class="feature-list" style="margin-top: 28px;">
@@ -85,9 +87,7 @@
                 <h2 class="section-title">Juice Concentrates</h2>
                 <p class="section-text">
                     Our juice concentrates are suitable for beverage production,
-                    industrial processing, and large-scale commercial use. This category
-                    supports businesses that require fruit-based inputs with practical
-                    logistics and dependable sourcing.
+                    industrial processing, and large-scale commercial use.
                 </p>
 
                 <div class="feature-list" style="margin-top: 28px;">
@@ -128,9 +128,7 @@
                 <span class="section-eyebrow">03</span>
                 <h2 class="section-title">Purées & Pulps</h2>
                 <p class="section-text">
-                    Fruit purées and pulps support a broad range of food manufacturing needs,
-                    including ingredient sourcing for desserts, bakery products, fillings,
-                    sauces, and other processed applications.
+                    Fruit purées and pulps support a broad range of food manufacturing needs.
                 </p>
 
                 <div class="feature-list" style="margin-top: 28px;">
@@ -152,38 +150,28 @@
             <span class="section-eyebrow">Industries we support</span>
             <h2 class="section-title">Built for business-to-business supply.</h2>
             <p class="section-text">
-                Our product categories are suited to commercial buyers looking for practical,
-                scalable, and internationally tradable fruit-based solutions.
+                Our product categories are suited to commercial buyers looking for scalable solutions.
             </p>
 
             <div class="cards" style="margin-top: 42px;">
                 <div class="card">
                     <div class="card-body">
                         <h3>Importers & distributors</h3>
-                        <p>
-                            Supporting trade businesses that require reliable sourcing,
-                            organized supply, and international product movement.
-                        </p>
+                        <p>Supporting trade businesses with reliable sourcing.</p>
                     </div>
                 </div>
 
                 <div class="card">
                     <div class="card-body">
                         <h3>Food manufacturers</h3>
-                        <p>
-                            Supplying processed fruit inputs for product development,
-                            manufacturing, and industrial processing.
-                        </p>
+                        <p>Supplying processed fruit inputs for production.</p>
                     </div>
                 </div>
 
                 <div class="card">
                     <div class="card-body">
                         <h3>Beverage companies</h3>
-                        <p>
-                            Providing concentrate and fruit-based solutions for juice
-                            and beverage production environments.
-                        </p>
+                        <p>Providing fruit-based solutions for beverage production.</p>
                     </div>
                 </div>
             </div>

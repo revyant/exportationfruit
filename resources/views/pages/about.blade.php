@@ -6,11 +6,11 @@
     <section class="hero" style="padding-bottom: 40px;">
         <div class="container" style="max-width: 900px;">
             <span class="section-eyebrow">About us</span>
-            <h1>Focused on reliable trade and long-term partnerships.</h1>
+
+            <h1>{{ site_content('about_title', 'Focused on reliable trade and long-term partnerships.') }}</h1>
+
             <p class="section-text" style="margin-top: 18px;">
-                Tredla Foods Co. operates in the international trade of processed fruit products,
-                supplying importers, distributors, and food industry businesses across global markets.
-                Our approach is built on consistency, clear communication, and practical sourcing.
+                {{ site_content('about_text', 'Tredla Foods Co. operates in the international trade of processed fruit products.') }}
             </p>
         </div>
     </section>
@@ -19,11 +19,12 @@
         <div class="container split-section">
             <div>
                 <span class="section-eyebrow">Our approach</span>
-                <h2 class="section-title">Built around consistency and professionalism.</h2>
+                <h2 class="section-title">
+                    {{ site_content('about_approach_title', 'Built around consistency and professionalism.') }}
+                </h2>
+
                 <p class="section-text">
-                    We understand that international trade requires reliability at every step.
-                    From sourcing to delivery, our focus is on maintaining product consistency,
-                    efficient coordination, and long-term business relationships.
+                    {{ site_content('about_approach_text', 'We focus on reliability, coordination, and long-term business relationships.') }}
                 </p>
             </div>
 
@@ -41,36 +42,29 @@
     <section class="soft-section section-glow">
         <div class="container">
             <span class="section-eyebrow">What defines us</span>
-            <h2 class="section-title">A business built on practical trade values.</h2>
+            <h2 class="section-title">
+                {{ site_content('about_values_title', 'A business built on practical trade values.') }}
+            </h2>
 
             <div class="cards" style="margin-top: 40px;">
                 <div class="card">
                     <div class="card-body">
                         <h3>Reliability</h3>
-                        <p>
-                            We focus on consistent supply and dependable coordination
-                            across international markets.
-                        </p>
+                        <p>We focus on consistent supply and dependable coordination.</p>
                     </div>
                 </div>
 
                 <div class="card">
                     <div class="card-body">
                         <h3>Long-term partnerships</h3>
-                        <p>
-                            Our goal is to build sustainable business relationships
-                            with clients and suppliers.
-                        </p>
+                        <p>We aim to build sustainable business relationships.</p>
                     </div>
                 </div>
 
                 <div class="card">
                     <div class="card-body">
                         <h3>Clear communication</h3>
-                        <p>
-                            We prioritize transparency and efficiency in all stages
-                            of the trading process.
-                        </p>
+                        <p>We prioritize transparency and efficiency in all stages.</p>
                     </div>
                 </div>
             </div>
@@ -90,11 +84,13 @@
 
             <div>
                 <span class="section-eyebrow">Market focus</span>
-                <h2 class="section-title">Serving international markets with a European focus.</h2>
+
+                <h2 class="section-title">
+                    {{ site_content('about_market_title', 'Serving international markets with a European focus.') }}
+                </h2>
+
                 <p class="section-text">
-                    Tredla Foods Co. operates across international markets, with a strong
-                    focus on Europe and surrounding regions. We work with partners who
-                    require reliable sourcing and consistent product availability.
+                    {{ site_content('about_market_text', 'We operate across international markets with a strong focus on Europe.') }}
                 </p>
             </div>
         </div>
@@ -103,11 +99,13 @@
     <section class="soft-section section-glow">
         <div class="container">
             <span class="section-eyebrow">Our role</span>
-            <h2 class="section-title">Connecting supply with demand.</h2>
+
+            <h2 class="section-title">
+                {{ site_content('about_role_title', 'Connecting supply with demand.') }}
+            </h2>
+
             <p class="section-text">
-                We act as a link between suppliers and buyers, ensuring that processed
-                fruit products move efficiently through international trade channels.
-                Our role is to simplify sourcing while maintaining professional standards.
+                {{ site_content('about_role_text', 'We link suppliers and buyers to ensure efficient trade and sourcing.') }}
             </p>
         </div>
     </section>

@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\AdminContentController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -21,6 +22,12 @@ Route::post('/contact', [ContactController::class, 'store'])->name('contact.stor
 Route::middleware(['auth', 'admin'])->group(function () {
     Route::get('/admin/messages', [ContactController::class, 'messages'])
         ->name('admin.messages');
+
+    Route::get('/admin/content', [AdminContentController::class, 'edit'])
+        ->name('admin.content.edit');
+
+    Route::post('/admin/content', [AdminContentController::class, 'update'])
+        ->name('admin.content.update');
 
     Route::get('/dashboard', function () {
         return redirect('/admin/messages');

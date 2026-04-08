@@ -7,10 +7,19 @@
     <section class="soft-section">
         <div class="container">
             <span class="section-eyebrow">Contact</span>
-            <h1 class="section-title">Get in touch</h1>
+
+            <h1 class="section-title">
+                {{ site_content('contact_title', 'Get in touch') }}
+            </h1>
+
             <p class="section-text">
-                Reach out to discuss supply opportunities, partnerships, or product availability.
+                {{ site_content('contact_text', 'Reach out to discuss supply opportunities, partnerships, or product availability.') }}
             </p>
+
+            <div style="margin-top: 20px;">
+                <p><strong>Email:</strong> {{ site_content('contact_email', 'info@example.com') }}</p>
+                <p><strong>Phone:</strong> {{ site_content('contact_phone', '+31 000 000 000') }}</p>
+            </div>
 
             <div style="margin-top: 40px; max-width: 700px;">
 

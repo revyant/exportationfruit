@@ -6,7 +6,9 @@
 
     <section class="soft-section">
         <div class="container">
-            <span class="section-eyebrow">Contact</span>
+            <span class="section-eyebrow">
+                {{ site_content('contact_eyebrow', 'Contact') }}
+            </span>
 
             <h1 class="section-title">
                 {{ site_content('contact_title', 'Get in touch') }}
@@ -78,19 +80,19 @@
                     </div>
 
                     <div>
-                    <textarea
-                        name="message"
-                        rows="6"
-                        placeholder="Tell us about your inquiry"
-                        style="width: 100%; padding: 14px 16px; border: 1px solid {{ $errors->has('message') ? '#d9534f' : 'var(--line)' }}; border-radius: 14px; font-size: 1rem; background: #fff; resize: vertical;"
-                    >{{ old('message') }}</textarea>
+                        <textarea
+                            name="message"
+                            rows="6"
+                            placeholder="Tell us about your inquiry"
+                            style="width: 100%; padding: 14px 16px; border: 1px solid {{ $errors->has('message') ? '#d9534f' : 'var(--line)' }}; border-radius: 14px; font-size: 1rem; background: #fff; resize: vertical;"
+                        >{{ old('message') }}</textarea>
                         @error('message')
                         <p style="margin-top: 8px; font-size: 0.92rem; color: #b42318;">{{ $message }}</p>
                         @enderror
                     </div>
 
                     <button class="btn btn-primary" type="submit">
-                        Send Inquiry
+                        {{ site_content('contact_button_text', 'Send Inquiry') }}
                     </button>
                 </form>
             </div>

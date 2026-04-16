@@ -108,3 +108,4 @@ class AdminContentController extends Controller
         return back()->with('success', 'Contact content updated successfully.');
     }
 }
+
